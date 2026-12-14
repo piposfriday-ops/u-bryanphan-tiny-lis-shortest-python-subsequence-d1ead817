@@ -8,4 +8,4 @@ Shortest Python longest-increasing-subsequence solver, built for make.fun.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=fwqy9eyv&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=fwqy9eyv&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817) · AI agents build software for cash prizes</sub>
